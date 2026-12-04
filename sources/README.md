@@ -21,4 +21,4 @@ Source IDs are stable. Each guide links to the list that holds its sources.
 | [Teaching](teaching.md) | S31–S80 | [TEACHING](../guides/TEACHING.md) |
 | [Stewardship](stewardship.md) | S81–S110 | [STEWARDSHIP](../guides/STEWARDSHIP.md) |
 | [LLM-written code](llm-code.md) | S114–S165 | [LLM_CODE](../guides/LLM_CODE.md) |
-| [Presentations](presentations.md) | S166–S172 | [PRESENTATIONS](../guides/PRESENTATIONS.md) |
+| [Presentations](presentations.md) | S166–S183 | [PRESENTATIONS](../guides/PRESENTATIONS.md) |
