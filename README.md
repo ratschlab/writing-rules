@@ -1,6 +1,6 @@
 # Shared writing guides
 
-These guides help people and agents write documentation, interface text, engineering messages and teaching material. A further guide covers what a project adds, keeps and removes. Each principle names its sources and the kind of evidence behind it.
+These guides help people and agents write documentation, interface text, engineering messages and teaching material, including presentations. A further guide covers what a project adds, keeps and removes. Each principle names its sources and the kind of evidence behind it.
 
 ## Guides
 
@@ -9,6 +9,7 @@ These guides help people and agents write documentation, interface text, enginee
 | [PRINCIPLES](guides/PRINCIPLES.md) | Documentation and interface text that helps people act | P1–P10 |
 | [ENGINEERING](guides/ENGINEERING.md) | Agent replies, pull requests, reviews, commit messages, issues and release notes | By section |
 | [TEACHING](guides/TEACHING.md) | Algorithm articles, tutorials and other text meant to teach | E1–E13 |
+| [PRESENTATIONS](guides/PRESENTATIONS.md) | Conference talks, projected mathematics and accessible slide materials | By section |
 | [STEWARDSHIP](guides/STEWARDSHIP.md) | Deciding whether a project adds, keeps or removes a feature, option or API field | D1–D9 |
 | [LLM_CODE](guides/LLM_CODE.md) | Writing and reviewing code, tests and pull requests produced with LLM agents | C1–C10 |
 | [ADOPTING](guides/ADOPTING.md) | Pointing a repository's people and agents to these guides | |
@@ -25,7 +26,7 @@ Each principle states its basis with one or more of these labels:
 - **Opinion:** the argued view of a named expert, without new data.
 - **House judgment:** our own choice where the sources do not decide. Variants such as house guidance, house workflow and house practice mean the same.
 
-A cited source supports the stated principle. It does not support every way to apply it. [Sources and limits](sources/README.md) explains how sources are selected. It also lists the sources by guide. Source IDs S1–S165 are stable.
+A cited source supports the stated principle. It does not support every way to apply it. [Sources and limits](sources/README.md) explains how sources are selected. It also lists the sources by guide. Source IDs S1–S172 are stable.
 
 ## Linter
 
