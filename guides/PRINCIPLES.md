@@ -84,6 +84,14 @@ Check text in context at relevant viewport sizes, zoom, text-spacing overrides a
 
 No font-independent `34em` cap, single phone screenshot or word-count proxy establishes usability or WCAG conformance. Automated accessibility checks complement manual keyboard, reading-order and task review.
 
+### Set type for the task
+
+For sustained reading, test a paragraph in the actual font and column. Can you find the start of the next line? Try a different column width or line spacing if you lose your place. Give a heading more space above than below so readers can see which paragraph it introduces. Reading studies give different results across tasks and displays. [S197–S198](../sources/typography.md)
+
+For a short heading, caption or label with a word stranded on the last line, try cutting a redundant word. Keep any qualification that changes the meaning. On a fixed page, a break between phrases can help. In a responsive or translated layout, let the text wrap and check the result at several widths. Treat a short final line as an invitation to edit. [S199–S200](../sources/typography.md)
+
+Align comparable numbers down a table column and put their unit in its heading when all values share it. In HTML, mark up the row and column headers so a reader can also identify each value without seeing the alignment. [S201–S202](../sources/typography.md)
+
 ### Diagrams in help pages
 
 When a page includes a figure, edit the figure and its surrounding text together. Start with the question the reader should be able to answer by tracing the drawing. Show the relationship that supplies the answer. For a dependency, draw the connections and show whether every input is required or any one is enough. For a sequence, show its order. Preserve any condition that changes what the reader can conclude. **Practice:** [Google on technical illustrations, S29](../sources/writing.md#diagrams)

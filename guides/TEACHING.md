@@ -52,6 +52,8 @@ Introduce each symbol where it is first needed, in words, and keep one meaning p
 
 Avoid "$n$ is the number of points" in one section and "$n$ is a multiple of $p$" in the next. Write "Let $m$ be a multiple of $p$."
 
+Check a dense formula at its final size. Can the reader distinguish a subscript from the next factor? Keep a number with its unit when the line wraps. In a figure, check the smallest label after sizing the figure for the page. [S203–S204](../sources/typography.md)
+
 ## E8. State every claim at its true strength
 
 Separate what is proved, what is expected under stated assumptions and what is observed in practice. Give each complexity bound with its kind: worst case, expected or amortized. Say what randomness affects: running time or correctness. Mark open questions as open and link the source. A wrong bound teaches the wrong model, and readers rarely recheck it. **House judgment**, applying [P4](PRINCIPLES.md#p4-preserve-facts-and-uncertainty) to teaching. **Opinion:** Lamport argues that structured proofs catch errors that prose proofs hide. [S57](../sources/teaching.md#teaching-and-explanation)

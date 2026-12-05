@@ -27,6 +27,8 @@ Show the information listeners need to inspect while you speak. A sentence headi
 
 Use fragments for labels. Use a subject and verb when people need to know who acts or what changes. “This flips” depends on the pointer. “The second row changes sign” survives a missed gesture. Give parallel instructions parallel verbs. Expand an unfamiliar abbreviation at its first useful appearance. Keep the same name for an object throughout a worked example. **Research and practice:** a classroom headline study favoured the redesigned slides overall, but some questions favoured the originals. It did not test sentence titles against equally informative fragments. [S184, S185](../sources/presentations.md)
 
+Check the exported slide for awkward wraps. “Browse questions by topic” fits on one line when the heading already identifies the audience. If two lines carry useful information, break between phrases and keep the type large enough to read. [Short labels and line breaks](PRINCIPLES.md#set-type-for-the-task)
+
 ### Decide what earns space on screen
 
 Keep the quantities, terms and conditions listeners must hold in mind while you explain the next step. Say the transitions aloud. Move a full procedure to the handout if people only need to inspect one comparison during the talk. If listeners must read a quotation, give them time to finish before talking through its implications.

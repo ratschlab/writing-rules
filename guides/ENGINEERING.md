@@ -66,6 +66,8 @@ Give the smallest useful reproduction, relevant versions and inputs, expected be
 
 In follow-up replies, answer the requested question directly and add the new evidence or changed conclusion. Keep a running investigation understandable without duplicating every previous message. If the earlier report was wrong, correct the claim explicitly. Distinguish a proposed fix, a merged fix and a released fix. Do not close an issue merely because a workaround exists; follow the maintainers' resolution criteria.
 
+When a reader needs to run a command, format it as code. Copy a long example from the rendered page into a plain-text editor and check that quotes, hyphens and line breaks preserve the command. [S205](../sources/typography.md)
+
 ## Release notes and migration instructions
 
 Explain notable effects for users, grouped by the project's release conventions. **Practice:** Keep a Changelog treats release history as a curated, human-readable record rather than a dump of commit messages. [S25](../sources/writing.md#engineering-communication)

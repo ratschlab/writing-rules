@@ -26,7 +26,7 @@ Each principle states its basis with one or more of these labels:
 - **Opinion:** the argued view of a named expert, without new data.
 - **House judgment:** our own choice where the sources do not decide. Variants such as house guidance, house workflow and house practice mean the same.
 
-A cited source supports the stated principle. It does not support every way to apply it. [Sources and limits](sources/README.md) explains how sources are selected. It also lists the sources by guide. Source IDs S1–S196 are stable.
+A cited source supports the stated principle. It does not support every way to apply it. [Sources and limits](sources/README.md) explains how sources are selected. It also lists the sources by guide. Source IDs S1–S205 are stable.
 
 ## Linter
 
