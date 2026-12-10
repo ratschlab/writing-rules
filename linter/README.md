@@ -4,7 +4,7 @@ The linter is an optional helper for the [guides](../README.md). It runs one Val
 
 [GUIDE.md](GUIDE.md) lists the checks and what stays with reviewers. [REVIEW.md](REVIEW.md) records how the inherited rules were reassessed in November 2026.
 
-Check IDs such as R4 belong to the linter. Vale reports them as `Writing.R4`. They reuse the numbers of the inherited rules in REVIEW.md. The guides use P, E, D and S IDs instead.
+Check IDs such as R4 belong to the linter. Vale reports them as `Writing.R4`. They reuse the numbers of the inherited rules in REVIEW.md. The guides use P, E, T, D, C and S IDs instead.
 
 The package, `pyproject.toml` and tests stay at the repository root, so `pip install .` works from a checkout or submodule.
 

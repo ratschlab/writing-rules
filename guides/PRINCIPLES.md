@@ -2,7 +2,7 @@
 
 Use these principles for English documentation and interface text. Choose the reader and task first. A research explanation, a command reference and a confirmation dialog need different amounts of detail. This guide is opinionated about clarity and accuracy; exact word limits and punctuation bans are optional house styles. For text whose goal is understanding, such as algorithm articles and conceptual explanations, also read [TEACHING.md](TEACHING.md).
 
-Each principle names its basis: **research**, **standard**, **practice**, or **house judgment**. See [sources and limitations](../sources/README.md). A cited source supports the stated principle, not every possible implementation of it. These principles require contextual review; the linter does not certify them.
+Each principle names its basis: **research**, **standard**, **practice**, or **house judgment**. See [sources and limits](../sources/README.md). A cited source supports the stated principle, not every possible implementation of it. These principles require contextual review; the linter does not certify them.
 
 ## P1. Give the reader the information needed for the task
 
@@ -104,6 +104,24 @@ Use short labels for the inputs, conditions and outcome. Move explanations, exam
 
 ## P10. Review meaning before mechanical style
 
-Before finishing, read the text as its intended reader: can they find the point, understand the state and take the right action? Check factual claims and examples, then run the repository's selected lint rules. This sequence is our **house workflow**, motivated by P1–P9. A clean lint result is not evidence of correctness, accessibility or successful comprehension.
+Before finishing, read the text as its intended reader: can they find the point, understand the state and take the right action? Check factual claims and examples, then run the repository's selected lint rules. This sequence is our **house workflow**, motivated by P1–P9. A clean lint result is not evidence of correctness, accessibility or successful comprehension. [Read the draft as each reader](#read-the-draft-as-each-reader) describes the reading step.
 
-Opinions are welcome when labeled and scoped. Teams can choose punctuation, capitalization, tone and tighter UI budgets. Keep those choices in a named local profile; evaluate false positives and user outcomes before treating them as universal rules.
+Opinions are welcome when labeled and scoped. Teams can choose punctuation, capitalization, tone and tighter UI budgets. Keep those choices in a named [house profile](ADOPTING.md#house-profile); evaluate false positives and user outcomes before treating them as universal rules.
+
+### Read the draft as each reader
+
+Writers tend to overrate how clear their own text is. They know what they meant, so an ambiguous sentence can read as clear to them. **Research:** in studies of speech, email and task prediction, speakers expected listeners to grasp ambiguous sentences more often than listeners did, and email senders overrated how well their tone came across. People judge another's view by adjusting from their own and stop too early, more so under time pressure. Experts underestimated how hard a task is for novices, and debiasing did not fix it. [S206–S209](../sources/audience.md#writers-misjudge-their-own-clarity)
+
+Before sending a message or publishing a page, name each intended reader and what they already know. For a message, that is the thread they saw, not your notes or your conversation with someone else. Then read the draft as that reader and look for the problems they would hit:
+
+- **Missing context:** why they get this now, what “it” or “the results” refer to, work they have not seen.
+- **Inconsistency:** numbers, names or claims that disagree with each other or with the linked material.
+- **Ambiguity:** a term they do not know or a sentence they could read another way.
+- **Overload:** detail that buries the point or does not change their decision.
+- **Unclear next step:** who acts next, and what they should do.
+
+Revise until that reader would not hit these problems. The list is **house judgment**. No study tested it.
+
+Predicting problems is no substitute for watching readers. Ask actual readers when you can. Ask them to say what the text tells them to do and where they hesitated. **Research:** experts predicted fewer than 15% of the problems readers marked in a brochure. Writers who studied transcripts of readers working through texts got better at predicting problems than writers taught audience-analysis heuristics. [S210, S211](../sources/audience.md#readers-find-problems-that-writers-miss)
+
+Language models also judge their own output poorly. **Research:** models struggled to correct their own reasoning without outside feedback, and they rated their own outputs higher than others'. [S212, S213](../sources/audience.md#language-models-reviewing-their-own-output) Neither study tested reviewing prose. **House practice:** an agent gives the draft to a second reviewer that sees only what the recipient will see.

@@ -1,6 +1,6 @@
 # Adopting the guide for people and agents
 
-Start with the guide that fits the task. [PRINCIPLES.md](PRINCIPLES.md) covers documentation and interface text. [ENGINEERING.md](ENGINEERING.md) covers pull requests, reviews, commit messages and issues. [TEACHING.md](TEACHING.md) covers text meant to teach. [STEWARDSHIP.md](STEWARDSHIP.md) covers what a project adds, keeps and removes. [LLM_CODE.md](LLM_CODE.md) covers problems that recur in code written with LLM agents. The optional [linter](../linter/README.md) checks a few surface patterns. A repository selects its audience, vocabulary and house style explicitly. Adoption does not import another repository's approval, security or release policy.
+Start with the guide that fits the task. [PRINCIPLES.md](PRINCIPLES.md) covers documentation and interface text. [ENGINEERING.md](ENGINEERING.md) covers pull requests, reviews, commit messages and issues. [TEACHING.md](TEACHING.md) covers text meant to teach. [STEWARDSHIP.md](STEWARDSHIP.md) covers what a project adds, keeps and removes. [LLM_CODE.md](LLM_CODE.md) covers problems that recur in code written with LLM agents. [PRESENTATIONS.md](PRESENTATIONS.md) covers talks and slides. The optional [linter](../linter/README.md) checks a few surface patterns. A repository selects its audience, vocabulary and house style explicitly. Adoption does not import another repository's approval, security or release policy.
 
 ## A small entry point
 
@@ -23,6 +23,8 @@ Before proposing a new feature, option, flag, endpoint or API field, read
 `docs/writing/guides/STEWARDSHIP.md`.
 Before submitting or reviewing code written with an LLM agent, run the checklist in
 `docs/writing/guides/LLM_CODE.md`.
+Before preparing or reviewing slides, read
+`docs/writing/guides/PRESENTATIONS.md`.
 Our local terminology and development/approval instructions take precedence.
 Before preparing contributions, issues, reviews or commit messages, read the relevant section of
 `docs/writing/guides/ENGINEERING.md`.
@@ -60,7 +62,7 @@ This project follows the shared writing guides with these differences.
   Reason: users scan options in an 80-column terminal.
 ```
 
-Shared IDs are P for [PRINCIPLES](PRINCIPLES.md), E for [TEACHING](TEACHING.md), D for [STEWARDSHIP](STEWARDSHIP.md) and C for [LLM_CODE](LLM_CODE.md). [ENGINEERING](ENGINEERING.md) has no IDs, so cite its section heading. A local rule added to an ENGINEERING section gets an H number and names the section. Write "check R7" for a [linter check](../linter/GUIDE.md), because the inherited rules in [REVIEW.md](../linter/REVIEW.md) reuse the same numbers. Local rules use H, so they never collide with a shared ID.
+Shared IDs are P for [PRINCIPLES](PRINCIPLES.md), E for [TEACHING](TEACHING.md), T for [PRESENTATIONS](PRESENTATIONS.md), D for [STEWARDSHIP](STEWARDSHIP.md) and C for [LLM_CODE](LLM_CODE.md). [ENGINEERING](ENGINEERING.md) has no IDs, so cite its section heading. A local rule added to an ENGINEERING section gets an H number and names the section. Write "check R7" for a [linter check](../linter/GUIDE.md), because the inherited rules in [REVIEW.md](../linter/REVIEW.md) reuse the same numbers. Local rules use H, so they never collide with a shared ID.
 
 The profile states the rule. A checker enforces only the part a pattern can find. If the project runs the shared linter, set the matching checks in its `.vale.ini` and put local terms in its own R8 style, as the [linter guide](../linter/README.md) describes.
 
